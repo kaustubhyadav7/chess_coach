@@ -45,8 +45,8 @@ flowchart LR
 ## Run it on your own games
 
 ```bash
-git clone https://github.com/kaustubhyadav7/chess-coach.git
-cd chess-coach
+git clone https://github.com/kaustubhyadav7/chess_coach.git
+cd chess_coach
 python -m venv .venv
 .venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
