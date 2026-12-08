@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Personal data + generated output (rebuild with fetch_games.py / analyze.py / report.py)
+data/
+report.html
+*.pdf
+
+# Stockfish binary (download your own from stockfishchess.org)
+engine/
+
+# Secrets, editor and OS junk
+.env
+.vscode/
+.DS_Store
+Thumbs.db
